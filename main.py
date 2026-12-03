@@ -1,6 +1,6 @@
 from pathlib import Path
 
-line = "Sorry I'm late — my toddler hid one shoe, then helped me look everywhere but where she hid it."
+line = "Sorry I'm late — my key snapped in the front door, so I climbed out the window and apologised to the hedge."
 assert 1 <= len(line) <= 140
 
 out = Path("/output/entry.txt")
